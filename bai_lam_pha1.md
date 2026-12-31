@@ -3,7 +3,7 @@
 - **Mã đề:** 12
 - **Họ tên:Đặng Minh Huyền**
 - **Lớp:CNTT1**
-- **Link repository:**
+- **Link repository:https://github.com/huyenminhmeomeo-077/HN_K26_CNTT1_GDWeb_H01**
 - **Hệ điều hành (Windows/macOS):macOS**
 - **Trình duyệt dùng để kiểm tra (Chrome/Edge…):Chrome**
 
