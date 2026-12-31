@@ -4,7 +4,7 @@
 - **Họ tên:*Đặng Minh Huyền *
 - **Lớp:CNTT1**
 - **Link repository:https://github.com/huyenminhmeomeo-077/HN_K26_CNTT1_GDWeb_H01**
-- **Công cụ AI đã dùng (ChatGPT/Claude/Gemini):**
+- **Công cụ AI đã dùng (ChatGPT/Claude/Gemini):Gemini**
 - **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:**
 
 ## 4.7. Responsive mobile-first
